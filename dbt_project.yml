@@ -1,0 +1,16 @@
+name: Ecommerce_DBT
+version: 1.0.0
+config-version: 2
+
+profile: Ecommerce_DBT
+
+model-paths: ["models"]
+
+models:
+  Ecommerce_DBT:
+    staging:
+      +schema: STAGING
+    intermediate:
+      +schema: INTERMEDIATE
+    marts:
+      +schema: MART
