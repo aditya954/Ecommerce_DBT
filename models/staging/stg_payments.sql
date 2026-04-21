@@ -1,4 +1,4 @@
 select
-    customer_id,
-    customer_unique_id
-from {{ source('raw', 'customers') }}
+    ORDER_ID as order_id,
+    PAYMENT_VALUE as payment_value
+from {{ source('raw', 'payments') }}
